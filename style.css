@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("common-bg.jpeg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+
+.main-title {
+    text-align: center;
+    margin-top: 20px;
+    color: #2c3e50;
+}
+
+
+.navbar {
+    background-color: #1e3a5f;
+    padding: 20px 0;
+}
+
+.nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-list li a:hover {
+    background-color: #f4b400;
+    color: black;
+}
+
+
+.info-container {
+    text-align: center;
+    margin: 30px auto;
+    max-width: 1100px;
+}
+
+.info-box {
+    display: inline-block;
+    width: 45%;
+    margin: 15px;
+    padding: 20px;
+
+    background: linear-gradient(135deg, #ffffff, #f2f2f2);
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+
+    text-align: left;
+    vertical-align: top;
+}
+
+.info-box h2 {
+    text-align: center;
+    color: #1e3a5f;
+}
+
+.info-box ul {
+    padding-left: 20px;
+}
+
+.info-box li {
+    margin-bottom: 6px;
+}
+
+
+.note-box {
+    width: 94%;
+    background-color: #fff3cd;
+    border-left: 6px solid #ff9800;
+    Border-right: 6px solid #ff9800;
+    font-weight: bold;
+    text-align: center;
+}

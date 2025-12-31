@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complaint Form - Fort Tour</title>
+<link rel="stylesheet" href="style.css">
+
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="index.html">-Home</a></li>
+            <li><a href="14thexp(b).html">-Sinhagad</a></li>
+            <li><a href="14thexp(c).html">-Lohagad</a></li>
+            <li><a href="14thexp(d).html">-Visapur</a></li>
+            <li><a href="14thexp(e).html">-Shivneri</a></li>
+            <li><a href="14thexp(f).html">-Purandar</a></li>
+            <li><a href="bookslot.html">-Book Trek Slot</a></li>
+            <li><a href="contactform.html">-Contact Form</a></li>
+           
+        </ul>
+    </nav>
+
+
+
+
+</head>
+
+<body>
+
+    <h1 style="text-align:center;">Complaint Form</h1>
+    <h3 style="text-align:center;">Submit your issue or complaint</h3>
+
+    <hr>
+
+    <form>
+
+        <h3>Your Details</h3>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" name="mobile" required><br><br>
+
+        <hr>
+
+        <h3>Complaint Details</h3>
+
+        <label>Select Complaint Type:</label><br>
+        <select name="complaint_type">
+            <option>Booking Issue</option>
+            <option>Guide Misbehavior</option>
+            <option>Payment Problem</option>
+            <option>Safety Concern</option>
+            <option>Other</option>
+        </select>
+        <br><br>
+
+        <label>Date of Incident:</label><br>
+        <input type="date" name="incident_date" required><br><br>
+
+        <label>Describe your complaint:</label><br>
+        <textarea name="complaint" rows="5" cols="40" placeholder="Write your complaint here..." required></textarea>
+        <br><br>
+
+        <label>Upload Evidence (optional):</label><br>
+        <input type="file" name="evidence"><br><br>
+
+        <input type="submit" value="Submit Complaint">
+
+    </form>
+
+</body>
+</html>
